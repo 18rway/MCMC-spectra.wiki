@@ -1,0 +1,1 @@
+This code is largely built to incorporate gaussians and lorentzian as potential models. This page briefly explains why these profiles are included and why these profiles would be all-encompassing.
