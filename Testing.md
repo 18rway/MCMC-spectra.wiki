@@ -7,6 +7,7 @@ We give the two outputs:
 
 Both results give essentially identical values(bar numerical differences) and are properly read in. We thus conclude the first test.
 The second test involved generating a set of gaussian and lorentzian data and ensuring the code does a proper full fit through MCMC using it's generated guess. We first generate a gaussian and get the following fit which verifies that our initial checks work correctly:
+
 <img width="625" alt="Screenshot 2024-04-30 at 1 49 56 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/36caf10e-6295-4186-9f43-2783dc0d9887">
 
 <img width="631" alt="Screenshot 2024-04-30 at 1 50 01 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/ab70ad20-0a19-4c8e-ab63-a0f8840d805c">
