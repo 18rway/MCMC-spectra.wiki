@@ -5,4 +5,5 @@ We give the two outputs:
 
 
 
-Both results give quite similar values and are properly read in. We thus conclude the first test.
+Both results give essentially identical values(bar numerical differences) and are properly read in. We thus conclude the first test.
+The second test involved generating a set of gaussian and lorentzian data and ensuring the code does a proper full fit through MCMC using it's generated guess.
