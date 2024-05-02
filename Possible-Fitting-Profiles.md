@@ -1,3 +1,3 @@
 This code is largely built to incorporate gaussians and lorentzian as potential models. The gaussian is of the general form:$\mu$
-$Ae^{-(x-\mu)^2/(2 \sigma^2 $
+$Ae^{-(x- \mu)^2/(2 \sigma^2)} $
  This page briefly explains why these profiles are included and why these profiles would be all-encompassing. Emission lines are expected to form gaussians due to thermal broadening of the line due to motion of gas within the supernova. Lorentzians are expected to form due to electron scattering essentially creating a broad lower-intensity component of a narrow line.
