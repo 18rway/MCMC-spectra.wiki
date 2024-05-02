@@ -11,8 +11,10 @@ The second test involved generating a set of gaussian and lorentzian data and en
 <img width="622" alt="Screenshot 2024-05-01 at 8 42 08 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/3bb49155-de76-439f-b07c-a38323fa48b6">
 
 We see clearly that the code has found the correct parameters(with good corner plots output) and thus is working as expected. We double check by inputting a two-gaussian with the same standard deviation(10) and different centers/amplitudes. Running the usual twop-step process and using our least squares output from step 1 as the guess in step 2, we achieve the following: 
-<img width="624" alt="Screenshot 2024-05-01 at 9 00 25 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/27e88292-c7e2-4140-b315-428ed
-<img width="792" alt="Screenshot 2024-05-01 at 9 00 18 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/1f24ac87-abd0-4954-b258-e7267df6d23f">
+ 
+<img width="624" alt="Screenshot 2024-05-01 at 9 00 25 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/73aba9f0-87b7-42f4-a93f-7a9e9005cb27">
+
+<img width="792" alt="Screenshot 2024-05-01 at 9 00 18 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/c930f6b2-6b84-4058-9b87-b3e15106dd97">
 
 We thus move to the third test having fully verified that the code works as expected. In this more broad test, we see how our code does when compared with standard scipy least_sq.
 
