@@ -1,0 +1,1 @@
+This page gives a brief description of potential future work with this code. The main future implementation which would be quite convenient and useful would be if the code could read in a list of spectra of one object and constrain the evolution of the line profiles over time. This would not require significant changes to the code and thus could hopefully be updated quite soon.
