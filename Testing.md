@@ -28,11 +28,11 @@ Our final results look like this:
 
 We see clearly that the code has found the correct parameters and thus is working as expected. We double check by inputting a two-gaussian with the same standard deviation(10) and different centers/amplitudes. Running the usual two-step process:
 ```
-python3 Reading_in.py Testing/Testing_gauss.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --plot_limits 200
+python3 Reading_in.py Testing/Testing_gauss.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --plot_limits 150
 ```
 We then use the guess generated from step 1 for step 2:
 ```
-python3 Fitting_functions.py Testing/Testing_gauss.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --plot_limits 200 --guess Testing/guess_gaussian.txt
+python3 Fitting_functions.py Testing/Testing_gauss.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --plot_limits 150 --guess Testing/guess_gaussian.txt
 ```
 We achieve the following results:
  
