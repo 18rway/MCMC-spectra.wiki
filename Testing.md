@@ -8,9 +8,9 @@ and then:
 python3 Reading_in.py Testing/2020ywx_B_abs.fits -z 0.0217 --correction 0.023 --pm 500 --wavelength 6563 
 ```
 The code gives the following similar outputs:
-<img width="630" alt="Screenshot 2024-04-30 at 12 47 39 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/e32405ec-cfc5-4e93-ac4c-4ecaf200f094">
-<img width="627" alt="Screenshot 2024-04-30 at 12 49 08 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/5159521d-1fb4-4f4b-8cec-e0eef1629152">
+<img width="630" alt="Screenshot 2024-05-09 at 2 24 42 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/5bf1abeb-80a5-4783-94ed-ffed41a8bc3a">
 
+<img width="629" alt="Screenshot 2024-05-09 at 2 25 02 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/7b1929d7-bd78-4c5b-99de-022011ba80a8">
 
 
 Both results give essentially identical values(bar numerical differences) and are properly read in. When using .csv files, be careful to have updated all relevant packages for the code as some strange results were noted when run with less-updated code. We thus conclude the first test.
