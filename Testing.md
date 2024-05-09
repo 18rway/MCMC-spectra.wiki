@@ -13,7 +13,7 @@ The code gives the following similar outputs:
 
 
 
-Both results give essentially identical values(bar numerical differences) and are properly read in. We thus conclude the first test.
+Both results give essentially identical values(bar numerical differences) and are properly read in. When using .csv files, be careful to have updated all relevant packages for the code as some strange results were noted when run with less-updated code. We thus conclude the first test.
 The second test involved generating a set of gaussian and lorentzian data and ensuring the code does a proper full fit through MCMC using it's generated guess. We first generate a lorentzian with a height and width of 1 centered at 0 and start with the Reading_in step. The code finds the correct guess, so we use this and proceed to the Fitting_functions.py step. Running our MCMC chains with our generated guess, we obtain the following results using the following steps:
 ```
 python3 Reading_in.py Testing/Testing_lorentzian.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --lorentzian True --plot_limits 10
