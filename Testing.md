@@ -34,10 +34,11 @@ We then use the guess generated from step 1 for step 2:
 ```
 python3 Fitting_functions.py Testing/Testing_gauss.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --plot_limits 150 --guess Testing/guess_gaussian.txt
 ```
+
 We achieve the following results:
  
 
-<img width="770" alt="Screenshot 2024-05-09 at 2 52 11 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/c4065cc0-95c8-49fe-b11e-697c5856a210">
+<img width="604" alt="Screenshot 2024-05-09 at 2 54 56 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/61942201-93a4-4798-8be3-6436948e296c">
 
 ![MCMC](https://github.com/18rway/MCMC-spectra/assets/66430731/5fa76cc0-6a87-4fca-a9b4-d3b253eadbe7)
 
