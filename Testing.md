@@ -1,11 +1,11 @@
 In order to verify and ensure the code is working as anticipated, three tests were performed. They are described in this section of the Wiki to also give further guidance as to usage of the code. The first test involved ensuring that the code can properly read the anticipated file formats and has the same output for two separate file formats with the same data. This is essentially also a test of the first step of the code. In order to do this, two files were input into the initial Reading_in step: a fits file as well as a .csv file both containing the exact same wavelength and flux data.
 We run the following commands: 
 ```
-python3 Reading_in.py Testing/2020ywx_0101524.csv -z 0.0217 --correction 0.023 --pm 500 --wavelength 6563 --plot_limits 10
+python3 Reading_in.py Testing/2020ywx_0101524.csv -z 0.0217 --correction 0.023 --pm 500 --wavelength 6563 
 ```
 and then:
 ```
-python3 Reading_in.py Testing/2020ywx_B_abs.fits -z 0.0217 --correction 0.023 --pm 500 --wavelength 6563 --plot_limits 10
+python3 Reading_in.py Testing/2020ywx_B_abs.fits -z 0.0217 --correction 0.023 --pm 500 --wavelength 6563 
 ```
 The code gives the following similar outputs:
 <img width="630" alt="Screenshot 2024-04-30 at 12 47 39 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/e32405ec-cfc5-4e93-ac4c-4ecaf200f094">
