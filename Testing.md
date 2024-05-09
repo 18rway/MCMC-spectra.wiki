@@ -36,7 +36,8 @@ python3 Fitting_functions.py Testing/Testing_gauss.csv -z 0 --correction 0 --pm 
 ```
 We achieve the following results:
  
-<img width="624" alt="Screenshot 2024-05-01 at 9 00 25 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/73aba9f0-87b7-42f4-a93f-7a9e9005cb27">
+
+<img width="770" alt="Screenshot 2024-05-09 at 2 52 11 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/c4065cc0-95c8-49fe-b11e-697c5856a210">
 
 <img width="792" alt="Screenshot 2024-05-01 at 9 00 18 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/c930f6b2-6b84-4058-9b87-b3e15106dd97">
 
