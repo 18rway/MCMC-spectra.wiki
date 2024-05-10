@@ -57,4 +57,6 @@ We find a great fit to the spectrum(plotted here with the best-fit MCMC model co
 <img width="588" alt="Screenshot 2024-05-02 at 1 44 56 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/bd24e920-e231-4a26-9c3d-da110b6f135a">
 
 
-By contrast, when running through curve_fit with **the exact same data and same guess**, the fit keeps trying to find strange absorption lines which are not present(with a very high $\chi^2$). We could force it to find values near ours, but this seems to be definitive evidence that our code works more efficiently without significant fine-tuning needed.
+By contrast, when running through curve_fit with **the exact same data and same guess**, the fit keeps trying to find strange absorption lines which are not present(with a very high $\chi^2$).
+The code for running curve_fit is in the testing subfolder.
+We could force it to find values near ours, but this seems to be definitive evidence that our code works more efficiently without significant fine-tuning needed.
