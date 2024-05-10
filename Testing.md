@@ -14,7 +14,7 @@ The code gives the following similar outputs:
 
 
 Both results give essentially identical values(bar numerical differences) and are properly read in. Be careful to have updated all relevant packages(including scipy) for the code as some strange results were noted when run with less-updated code. We thus conclude the first test.
-The second test involved generating a set of gaussian and lorentzian data and ensuring the code does a proper full fit through MCMC using it's generated guess. We first generate a lorentzian with a height and width of 1 centered at 0 and start with the Reading_in step. The code finds the correct guess, so we use this and proceed to the Fitting_functions.py step. Running our MCMC chains with our generated guess, we obtain the following results using the following steps:
+The second test involved generating a set of gaussian and lorentzian data and ensuring the code does a proper full fit through MCMC using it's generated guess. We first generate a lorentzian with a height and width of 1 centered at 0 and start with the Reading_in step. The code finds the correct parameters, so we use this and proceed to the Fitting_functions.py step. Running our MCMC chains with our generated guess, we obtain the following results using the following steps:
 ```
 python3 Reading_in.py Testing/Testing_lorentzian.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --lorentzian True --plot_limits 10
 ```
@@ -58,5 +58,5 @@ We find a great fit to the spectrum(plotted here with the best-fit MCMC model co
 
 
 By contrast, when running through curve_fit with **the exact same data and same guess**, the fit keeps trying to find strange absorption lines which are not present(with a very high $\chi^2$).
-The code for running curve_fit is in the testing subfolder.
-We could force it to find values near ours, but this seems to be definitive evidence that our code works more efficiently without significant fine-tuning needed.
+The code for running curve_fit on this data is in the testing subfolder in a notebook.
+We could force curve_fit to do the fit in a more restricted way, but this seems to be definitive evidence that our code works more effectively without significant fine-tuning needed.
