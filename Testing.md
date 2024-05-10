@@ -13,7 +13,7 @@ The code gives the following similar outputs:
 <img width="629" alt="Screenshot 2024-05-09 at 2 25 02 PM" src="https://github.com/18rway/MCMC-spectra/assets/66430731/7b1929d7-bd78-4c5b-99de-022011ba80a8">
 
 
-Both results give essentially identical values(bar numerical differences) and are properly read in. Be careful to have updated all relevant packages(including scipy) for the code as some strange results were noted when run with less-updated code. We thus conclude the first test.
+Both results give essentially identical values(bar numerical differences) and are properly read in. Be careful to have updated all relevant packages(including scipy) for the code as some strange results were noted when run with less-updated code(but this was only for the first step). We thus conclude the first test.
 The second test involved generating a set of gaussian and lorentzian data and ensuring the code does a proper full fit through MCMC using it's generated guess. We first generate a lorentzian with a height and width of 1 centered at 0 and start with the Reading_in step. The code finds the correct parameters, so we use this and proceed to the Fitting_functions.py step. Running our MCMC chains with our generated guess, we obtain the following results using the following steps:
 ```
 python3 Reading_in.py Testing/Testing_lorentzian.csv -z 0 --correction 0 --pm 500 --wavelength 0 --continuum_sub False --lorentzian True --plot_limits 10
